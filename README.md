@@ -10,7 +10,7 @@
   </a>
 </p>
 
-I bridge the gap between high-level AI reasoning and low-level systems performance. My work focuses on building infrastructure that is fast, memory-safe, and capable of production-grade throughput—whether that is an ACID-compliant financial ledger or a real-time RAG pipeline.
+I bridge the gap between high-level AI reasoning and low-level systems performance. My work focuses on building infrastructure that is fast, memory-safe, and capable of production-grade throughput, whether that is an ACID-compliant financial ledger or a real-time RAG pipeline.
 
 - **Focus:** High-Assurance Fintech, Distributed Systems, and Agentic Workflows.
 - **Current Role:** Lead Systems Engineer at Safro.
